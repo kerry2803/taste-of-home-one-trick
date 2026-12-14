@@ -1,8 +1,9 @@
 import os
 
 ENTRY = (
-    "Carbonara tastes like home when 30g guanciale fat, off the heat at 65°C, "
-    "turns 3 yolks and pecorino into silk—Dad still twirls it like he's defusing a bomb."
+    "Mom's fried chicken: marinate overnight in salted yoghurt with grated garlic, "
+    "double-dredge, fry till deep gold and crackling—'Crunch you can hear,' she said, "
+    "'means nobody checks their phone.'"
 )
 
 
@@ -15,6 +16,7 @@ def main() -> None:
     with open(path, encoding="utf-8") as fh:
         written = fh.read()
     assert written == ENTRY and 1 <= len(written) <= 200
+    assert "fried chicken" in written and "phone" in written
 
 
 if __name__ == "__main__":

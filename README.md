@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/kerry2803/taste-of-home-one-trick/rank.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 [![reward](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/kerry2803/taste-of-home-one-trick/reward.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 
-One home recipe line: carbonara, guanciale fat off the heat at 65°C, yolks and pecorino into silk.
+One home recipe line: Mom's fried chicken, salted yoghurt and garlic overnight, double-dredged till deep gold and crackling.
 
 ## Run it
 
